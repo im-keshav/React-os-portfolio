@@ -1,0 +1,107 @@
+/**
+ * @file: profile.config.ts
+ * @author: Keshav Mehta
+ * @summary: Frontend & Full-Stack Developer | MCA Graduate
+ */
+
+// --------------------------------------------------
+// 1. CORE SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "TailwindCSS"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Python"
+  ],
+
+  tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
+  ]
+};
+
+// --------------------------------------------------
+// 2. PROJECT EXPERIENCE
+// --------------------------------------------------
+
+class ProfessionalHistory {
+
+  /** PROJECT WORK
+   * @period 2024 - Present
+   */
+
+  public async Personal_Projects() {
+
+    const role = "Frontend / Full Stack Developer";
+
+    const projects = [
+      "Weather Detection Web App (HTML, CSS, JavaScript)",
+      "AI Resume Analyzer (Python)",
+      "Backend Follow System API (Node.js, MongoDB)"
+    ];
+
+    const skills = [
+      "REST API Development",
+      "API Integration",
+      "Responsive Web Design"
+    ];
+
+    return { role, projects, skills };
+  }
+
+  /** DEVELOPMENT FOCUS */
+
+  public Learning() {
+
+    this.focus = [
+      "Advanced React Development",
+      "Backend Development with Node.js",
+      "Machine Learning with Python"
+    ];
+  }
+}
+
+// --------------------------------------------------
+// 3. ACHIEVEMENTS
+// --------------------------------------------------
+
+const achievements = [
+  "Developed multiple web applications using React and Node.js",
+  "Built AI Resume Analyzer using Python",
+  "Strong understanding of full-stack development"
+];
+
+// --------------------------------------------------
+// 4. EDUCATION
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  ["Master of Computer Applications (MCA)"],
+  ["Bachelor of Computer Applications"]
+]);
+
+export default new ProfessionalHistory();
+
+
+/* TERMINAL OUTPUT */
+
+$ user --status
+> Name: Keshav Mehta
+> Role: Frontend / Full Stack Developer
+> Education: MCA Graduate
+> Status: Open to Opportunities
+> Location: India / Remote
+> Skills Loaded... [██████████] 100%
+> Ready.
