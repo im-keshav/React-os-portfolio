@@ -13,8 +13,8 @@ const Cli = ({ windowName, setWindowsState }) => {
         skills: {
             description: 'List technical skills',
             usage: 'skills',
-            fn: () => `Frontend: React, Vue.js, Vanilla JS, Sass, HTML/CSS
-Backend: Node.js, Express, Python, Django
+            fn: () => `Frontend: React, Vanilla JS, Sass, HTML/CSS ,SCSS
+Backend: Node.js, Express, Python, 
 Databases: MongoDB, PostgreSQL, MySQL
 Tools: Git, Docker, Webpack, Vite
 Cloud: AWS, Azure, Heroku`
@@ -23,34 +23,34 @@ Cloud: AWS, Azure, Heroku`
             description: 'View my projects',
             usage: 'projects',
             fn: () => `1. Portfolio Website - React + Vite
-2. E-commerce Platform - MERN Stack
+2. PicGAl - React + Redux
 3. Task Management App - Next.js
 4. Real-time Chat App - Socket.io
-5. Data Dashboard - React + Chart.js`
+5. Coffee Shop - HTML/CSS + Vanilla JS`
         },
         experience: {
             description: 'Display work experience',
-            usage: 'experience',
-            fn: () => `Senior Developer @ Tech Corp (2022 - Present)
+            usage: 'Fresher',
+            fn: () => `Frontend Developer Intern @ Zidio Developer (May 2025 - Aug 2025)
   - Led development of 5+ React applications
   - Mentored junior developers
 
-Full Stack Developer @ Web Solutions (2020 - 2022)
+Frontend Developer Intern @ TechGrow (Feb 2025 - May 2025)
   - Built scalable APIs with Node.js
   - Designed responsive UIs with React`
         },
         contact: {
             description: 'Get contact information',
             usage: 'contact',
-            fn: () => `Email: ankur@example.com
-Phone: +1 (555) 123-4567
-Location: San Francisco, CA`
+            fn: () => `Email: mehtakeshav029@gmail.com
+Phone: +91 94664-77966
+Location: Gurugram India`
         },
         github: {
             description: 'Open GitHub profile',
             usage: 'github',
             fn: () => {
-                window.open('https://github.com', '_blank')
+                window.open('https://github.com/im-keshav', '_blank')
                 return 'Opening GitHub...'
             }
         },
@@ -62,9 +62,8 @@ Location: San Francisco, CA`
         social: {
             description: 'View social media links',
             usage: 'social',
-            fn: () => `Twitter: @ankurdev
-LinkedIn: /in/ankurprajapati
-Portfolio: ankurprajapati.dev`
+            fn: () => `
+LinkedIn: https://www.linkedin.com/in/keshav-mehta-a21397329/ `
         },
         echo: {
             description: 'Echo a passed string',
